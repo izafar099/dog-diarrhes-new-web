@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Diarrhea Symptom Checker</title>
+    <meta name="description"
+        content="Use our interactive tool to check if your dog's diarrhea is an emergency. Instant results and advice.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        select,
+        input[type="radio"] {
+            /* Basic styling */
+        }
+
+        select {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-sm);
+            background-color: white;
+            font-size: 1rem;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .radio-option {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">🐾 DogHealth<span style="color:var(--color-secondary);">Guide</span></a>
+            <button class="mobile-toggle">☰</button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="diarrhea.html">Dog Diarrhea</a></li>
+                    <li><a href="anal-glands.html">Anal Glands</a></li>
+                    <li><a href="tools.html" class="active">Symptom Checker</a></li>
+                    <li><a href="vet-clinics.html">Find a Vet</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="section" style="background: var(--color-bg);">
+        <div class="container">
+            <h1>Symptom Checker Tool</h1>
+            <p>Answer a few questions to see if your dog needs a vet.</p>
+        </div>
+    </div>
+
+    <div class="container section">
+        <div style="max-width: 700px; margin: 0 auto;">
+            <form id="risk-form"
+                style="background: white; padding: 2rem; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+
+                <!-- Age -->
+                <div class="form-group">
+                    <label>How old is your dog?</label>
+                    <select name="age" required>
+                        <option value="" disabled selected>Select Age</option>
+                        <option value="puppy">Puppy (< 1 year)</option>
+                        <option value="adult">Adult (1-7 years)</option>
+                        <option value="senior">Senior (7+ years)</option>
+                    </select>
+                </div>
+
+                <!-- Size (Not used in logic heavily but good for data) -->
+                <div class="form-group">
+                    <label>Dog Size?</label>
+                    <select name="size">
+                        <option value="small">Small / Toy</option>
+                        <option value="medium">Medium</option>
+                        <option value="large">Large / Giant</option>
+                    </select>
+                </div>
+
+                <!-- Duration -->
+                <div class="form-group">
+                    <label>How long has the diarrhea lasted?</label>
+                    <div class="radio-group">
+                        <label class="radio-option"><input type="radio" name="duration" value="1_day" required> Just
+                            started (< 24 hrs)</label>
+                                <label class="radio-option"><input type="radio" name="duration" value="2_3_days"> 2-3
+                                    Days</label>
+                                <label class="radio-option"><input type="radio" name="duration" value="week_plus"> More
+                                    than a week</label>
+                    </div>
+                </div>
+
+                <!-- Stool Type -->
+                <div class="form-group">
+                    <label>What does the stool look like?</label>
+                    <select name="stool" required>
+                        <option value="" disabled selected>Select Appearance</option>
+                        <option value="watery">Liquid / Watery</option>
+                        <option value="soft">Soft / Mushy</option>
+                        <option value="yellow">Yellow / Orange</option>
+                        <option value="green">Green</option>
+                        <option value="bloody">Bloody (Red / Streaks) - 🚨</option>
+                        <option value="black">Black / Tarry - 🚨</option>
+                    </select>
+                </div>
+
+                <!-- Other Symptoms -->
+                <div class="form-group">
+                    <label>Any other symptoms?</label>
+                    <select name="symptoms" required>
+                        <option value="normal">Acting Normal / Happy</option>
+                        <option value="lethargy">Lethargic / Tired</option>
+                        <option value="vomiting">Vomiting</option>
+                        <option value="pain">In Pain / Whining</option>
+                    </select>
+                </div>
+
+                <!-- Context -->
+                <div class="form-group">
+                    <label>Did you change their food recently?</label>
+                    <div class="radio-group">
+                        <label class="radio-option"><input type="radio" name="diet_change" value="yes"> Yes</label>
+                        <label class="radio-option"><input type="radio" name="diet_change" value="no" checked>
+                            No</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Did they eat garbage or something odd?</label>
+                    <div class="radio-group">
+                        <label class="radio-option"><input type="radio" name="garbage" value="yes"> Yes</label>
+                        <label class="radio-option"><input type="radio" name="garbage" value="no" checked> No</label>
+                    </div>
+                </div>
+
+                <div style="margin-top: 2rem;">
+                    <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;">Check Risk
+                        Level</button>
+                </div>
+            </form>
+
+            <div id="result-container" style="margin-top: 3rem;"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>DogHealthGuide</h3>
+                    <p>Helping your furry friend feel better, one poop at a time.</p>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="diarrhea.html">Dog Diarrhea</a></li>
+                        <li><a href="treatment.html">Treatments</a></li>
+                        <li><a href="puppy-health.html">Puppy Health</a></li>
+                        <li><a href="vet-clinics.html">Find a Vet</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h4>Disclaimer</h4>
+                    <p style="font-size: 0.9rem; color: #aaa;">This website provides general information and is not a
+                        substitute for professional veterinary care. If your dog is acting lethargic or has bloody
+                        stool, see a vet immediately.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem; border-top: 1px solid #444; padding-top: 1rem;">
+                <p>&copy; 2024 Dog Health Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="risk-checker.js"></script>
+</body>
+
+</html>

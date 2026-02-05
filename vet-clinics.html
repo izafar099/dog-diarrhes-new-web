@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find a Vet Clinic | Dog Health Guide</title>
+    <meta name="description"
+        content="Find a local veterinarian or emergency animal hospital near you. Urgent care tips included.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">🐾 DogHealth<span style="color:var(--color-secondary);">Guide</span></a>
+            <button class="mobile-toggle">☰</button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="diarrhea.html">Dog Diarrhea</a></li>
+                    <li><a href="anal-glands.html">Anal Glands</a></li>
+                    <li><a href="tools.html">Symptom Checker</a></li>
+                    <li><a href="vet-clinics.html" class="active">Find a Vet</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="section" style="background: var(--color-bg);">
+        <div class="container">
+            <h1>Find a Veterinarian</h1>
+            <p>Locate the specific care your dog needs, from routine checkups to emergency services.</p>
+        </div>
+    </div>
+
+    <div class="container section">
+        <div class="card" style="padding: 2rem; max-width: 800px; margin: 0 auto 3rem;">
+            <h3>🔍 Search Local Clinics</h3>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem;">
+                <input type="text" placeholder="Enter your City or Zip Code"
+                    style="flex: 1; padding: 0.75rem; border: 1px solid #ccc; border-radius: var(--radius-sm);">
+                <button class="btn btn-primary"
+                    onclick="alert('This is a demo feature. In a real app, this would connect to the Google Maps API or a vet database.')">Search</button>
+            </div>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem;">
+            <div>
+                <h2>Tips for Choosing a Vet</h2>
+                <ul style="list-style: disc; margin-left: 1.5rem; line-height: 1.8;">
+                    <li><strong>Review Hours:</strong> Do they have weekend availability?</li>
+                    <li><strong>Emergency Care:</strong> Do they have 24/7 services or partner with an ER?</li>
+                    <li><strong>Specialties:</strong> If your dog has specific stomach issues, look for internal
+                        medicine specialists.</li>
+                    <li><strong>Cost:</strong> Ask about exam fees upfront.</li>
+                </ul>
+            </div>
+            <div>
+                <h2>Preparing for Your Visit</h2>
+                <ul style="list-style: disc; margin-left: 1.5rem; line-height: 1.8;">
+                    <li>Bring a fresh stool sample (less than 12 hours old).</li>
+                    <li>Write down when symptoms started.</li>
+                    <li>Take photos of the stool if you can't bring a sample.</li>
+                    <li>List all foods and treats your dog ate recently.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>DogHealthGuide</h3>
+                    <p>Helping your furry friend feel better, one poop at a time.</p>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="diarrhea.html">Dog Diarrhea</a></li>
+                        <li><a href="treatment.html">Treatments</a></li>
+                        <li><a href="puppy-health.html">Puppy Health</a></li>
+                        <li><a href="vet-clinics.html">Find a Vet</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h4>Disclaimer</h4>
+                    <p style="font-size: 0.9rem; color: #aaa;">This website provides general information and is not a
+                        substitute for professional veterinary care. If your dog is acting lethargic or has bloody
+                        stool, see a vet immediately.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem; border-top: 1px solid #444; padding-top: 1rem;">
+                <p>&copy; 2024 Dog Health Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>

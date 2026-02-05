@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Poop Color Chart: What It Means</title>
+    <meta name="description"
+        content="Decode your dog's stool color. Yellow, green, black, red, or white poop explained.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .color-swatch {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            border: 2px solid rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">🐾 DogHealth<span style="color:var(--color-secondary);">Guide</span></a>
+            <button class="mobile-toggle">☰</button>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="diarrhea.html">Dog Diarrhea</a></li>
+                    <li><a href="anal-glands.html">Anal Glands</a></li>
+                    <li><a href="tools.html">Symptom Checker</a></li>
+                    <li><a href="vet-clinics.html">Find a Vet</a></li>
+                    <li><a href="blog.html">Resources</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="section" style="background: var(--color-bg);">
+        <div class="container">
+            <h1>Dog Poop Color Meaning</h1>
+            <p>Your dog's stool is a window into their digestive health. Here is what the colors mean.</p>
+        </div>
+    </div>
+
+    <div class="container section">
+        <div class="card-grid">
+            <!-- Brown -->
+            <div class="card" style="text-align: center;">
+                <div class="color-swatch" style="background-color: #795548; margin: 0 auto 1rem;"></div>
+                <h3>🟤 Chocolate Brown</h3>
+                <p><strong>Healthy!</strong> A firm, log-shaped chocolate brown stool is normal.</p>
+            </div>
+
+            <!-- Yellow -->
+            <div class="card" style="text-align: center;">
+                <div class="color-swatch" style="background-color: #FBC02D; margin: 0 auto 1rem;"></div>
+                <h3>🟡 Yellow / Orange</h3>
+                <p>Can indicate food intolerance, liver issues, or just a change in diet. If it persists, see a vet.</p>
+            </div>
+
+            <!-- Green -->
+            <div class="card" style="text-align: center;">
+                <div class="color-swatch" style="background-color: #4CAF50; margin: 0 auto 1rem;"></div>
+                <h3>🟢 Green</h3>
+                <p>Usually grass consumption. Could also be gallbladder issues or parasites if frequent.</p>
+            </div>
+
+            <!-- Red -->
+            <div class="card" style="text-align: center;">
+                <div class="color-swatch" style="background-color: #D32F2F; margin: 0 auto 1rem;"></div>
+                <h3>🔴 Red / Bloody</h3>
+                <p style="color: var(--color-danger); font-weight: bold;">Warning!</p>
+                <p>Fresh blood indicates bleeding in the lower GI tract. Colitis, parvovirus, or injury. <strong>Vet
+                        needed.</strong></p>
+            </div>
+
+            <!-- Black -->
+            <div class="card" style="text-align: center;">
+                <div class="color-swatch" style="background-color: #212121; margin: 0 auto 1rem;"></div>
+                <h3>⚫ Black / Tarry</h3>
+                <p style="color: var(--color-danger); font-weight: bold;">Medical Emergency!</p>
+                <p>Digested blood from the upper GI tract or stomach ulcer. Very serious.</p>
+            </div>
+
+            <!-- White/Grey -->
+            <div class="card" style="text-align: center;">
+                <div class="color-swatch"
+                    style="background-color: #EEEEEE; border: 1px solid #ccc; margin: 0 auto 1rem;"></div>
+                <h3>⚪ White / Grey</h3>
+                <p>Can mean calcium surplus (too much bone) or Pancreatic issues. Grey/Greasy stool indicates EPI
+                    (Exocrine Pancreatic Insufficiency).</p>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem; text-align: center;">
+            <p class="lead">Is your dog having weird poop + other symptoms?</p>
+            <a href="tools.html" class="btn btn-primary">Run the Symptom Checker</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem;">
+                <div style="flex: 1; min-width: 250px;">
+                    <h3>DogHealthGuide</h3>
+                    <p>Helping your furry friend feel better, one poop at a time.</p>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h4>Quick Links</h4>
+                    <ul style="list-style: none;">
+                        <li><a href="diarrhea.html">Dog Diarrhea</a></li>
+                        <li><a href="treatment.html">Treatments</a></li>
+                        <li><a href="puppy-health.html">Puppy Health</a></li>
+                        <li><a href="vet-clinics.html">Find a Vet</a></li>
+                    </ul>
+                </div>
+                <div style="flex: 1; min-width: 250px;">
+                    <h4>Disclaimer</h4>
+                    <p style="font-size: 0.9rem; color: #aaa;">This website provides general information and is not a
+                        substitute for professional veterinary care. If your dog is acting lethargic or has bloody
+                        stool, see a vet immediately.</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 3rem; border-top: 1px solid #444; padding-top: 1rem;">
+                <p>&copy; 2024 Dog Health Guide. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="/main.js"></script>
+</body>
+
+</html>
